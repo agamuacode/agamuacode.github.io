@@ -767,8 +767,11 @@ footer {
   background: var(--dark); border-top: 1px solid var(--dark-border);
   padding: 2.5rem 5%; text-align: center;
 }
-footer p { font-size: 0.78rem; color: #4a3f34; }
-footer strong { color: var(--dark-muted); }
+footer p { font-size: 0.78rem; color: var(--dark-muted); }
+footer strong { color: var(--white); }
+.site-footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 1.75rem; margin-bottom: 1rem; }
+.site-footer-links a { display: inline-flex; align-items: center; gap: .5rem; color: var(--dark-muted); font-size: .82rem; transition: color .2s ease; }
+.site-footer-links a:hover { color: var(--accent-lit); }
 
 /* ═══ GRID OVERLAY ═══ */
 .has-grid-light,
@@ -896,6 +899,7 @@ footer strong { color: var(--dark-muted); }
   .project-image { height: 210px; }
 }
 @media (max-width: 480px) {
+  .site-footer-links { gap: .9rem 1.25rem; }
   .skills-grid { grid-template-columns: 1fr !important; }
   .about-intro { padding: calc(var(--nav-h) + 26px) 18px 40px; }
   .about-intro-grid { gap: 22px; }
@@ -1956,6 +1960,7 @@ footer,
   .articles-featured-card { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 520px) {
+  body[data-page="proyek"] .floating-btns { display: none; }
   .portfolio-hero { padding-inline: 18px; }
   .portfolio-intro { font-size: .82rem; }
   .portfolio-focus-tags { gap: 6px; }
