@@ -18,17 +18,31 @@
 // ═══ Hamburger menu ═══
 const ham = document.getElementById('hamburger');
 const navEl = document.getElementById('navLinks');
-ham.addEventListener('click', () => {
+ham?.addEventListener('click', () => {
   const open = navEl.classList.toggle('open');
   ham.setAttribute('aria-expanded', open);
 });
 
 // ═══ Tautan menu aktif sesuai halaman (body data-page) ═══
 const page = document.body.dataset.page;
-navEl.querySelectorAll('a').forEach(a => {
+navEl?.querySelectorAll('a').forEach(a => {
   if (a.dataset.nav === page) {
     a.classList.add('active');
     a.setAttribute('aria-current', 'page');
+  }
+});
+
+navEl?.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    navEl.classList.remove('open');
+    ham?.setAttribute('aria-expanded', 'false');
+  });
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    navEl?.classList.remove('open');
+    ham?.setAttribute('aria-expanded', 'false');
   }
 });
 

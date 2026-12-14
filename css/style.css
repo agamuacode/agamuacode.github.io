@@ -954,6 +954,7 @@ footer strong { color: var(--dark-muted); }
   }
   .nav-links.open { display: flex; }
   .hamburger { display: flex; }
+  .nav-cta { display: none; }
   .nav-social { display: none; }
   .hero-grid { grid-template-columns: 1fr !important; text-align: center; }
   .hero-sub { margin-left: auto; margin-right: auto; }
