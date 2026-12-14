@@ -5,8 +5,8 @@ const articles = [
     category: 'Pengembangan Web',
     excerpt: 'Kenali tiga fondasi web dan urutan belajar yang membantu pemula membangun halaman pertamanya.',
     minutes: 6,
-    image: '../assets/img/proyek-sttb-website.jpg',
-    imageAlt: 'Contoh halaman website yang dibangun untuk STT Baptis di Tanah Papua',
+    image: '../assets/img/stt-baptis-homepage.jpeg',
+    imageAlt: 'Tampilan halaman utama situs STT Baptis di Tanah Papua',
     icon: 'fa-code',
     sections: [
       { heading: 'Tiga teknologi dengan tugas berbeda', text: 'HTML menyusun isi dan struktur halaman. CSS mengatur tata letak serta tampilannya. JavaScript menambahkan perilaku, misalnya tombol interaktif atau data yang dimuat tanpa memuat ulang halaman.' },
@@ -21,8 +21,8 @@ const articles = [
     category: 'Pengembangan Web',
     excerpt: 'Prinsip dasar layout fleksibel, gambar adaptif, dan breakpoint agar konten tetap mudah digunakan di berbagai layar.',
     minutes: 7,
-    image: '../assets/img/proyek-sttb-profil.jpg',
-    imageAlt: 'Tampilan website Profil Akademik STTB di komputer dan ponsel',
+    image: '../assets/img/stt-baptis-homepage.jpeg',
+    imageAlt: 'Tampilan halaman utama situs STT Baptis di Tanah Papua',
     icon: 'fa-mobile-screen',
     sections: [
       { heading: 'Mulai dari konten dan layar kecil', text: 'Desain responsif bukan sekadar mengecilkan tampilan desktop. Tentukan informasi paling penting, susun agar mudah dibaca pada layar kecil, kemudian lebarkan tata letak saat ruang layar bertambah.' },
@@ -37,8 +37,8 @@ const articles = [
     category: 'Pengembangan Web',
     excerpt: 'Pelajari alur permintaan HTTP, penanganan respons, dan cara menampilkan data API dengan lebih tangguh.',
     minutes: 8,
-    image: '../assets/img/proyek-sttb-portal.jpg',
-    imageAlt: 'Tampilan portal akademik hasil pengembangan proyek komunitas',
+    image: '../assets/img/stt-baptis-homepage.jpeg',
+    imageAlt: 'Tampilan halaman utama situs STT Baptis di Tanah Papua',
     icon: 'fa-arrows-rotate',
     sections: [
       { heading: 'Apa yang dilakukan fetch?', text: 'Fetch mengirim permintaan ke sebuah alamat layanan dan memberikan Promise berisi respons. Respons perlu diperiksa statusnya sebelum isinya dibaca sebagai JSON atau format lain.' },
@@ -120,8 +120,8 @@ const articles = [
     category: 'Proyek Papua',
     excerpt: 'Mengenal kolaborasi website dan portal akademik untuk Sekolah Tinggi Teologi Baptis Papua dari kebutuhan informasi hingga pengalaman pengguna.',
     minutes: 8,
-    image: '../img/sttbp.png',
-    imageAlt: 'Tampilan proyek website dan portal akademik STT Baptis Papua',
+    image: '../assets/img/stt-baptis-homepage.jpeg',
+    imageAlt: 'Tampilan halaman utama situs STT Baptis di Tanah Papua',
     icon: 'fa-graduation-cap',
     sections: [
       { heading: 'Informasi akademik yang mudah ditemukan', text: 'Lembaga pendidikan memiliki beragam informasi untuk calon mahasiswa, mahasiswa, staf, dan masyarakat. Website profil dan portal akademik STT Baptis Papua menjadi bagian dari upaya menghadirkan informasi institusi serta akses ke layanan akademik dalam ruang digital.' },
