@@ -96,6 +96,24 @@ const articles = [
     ]
   },
   {
+    slug: 'beranda-agamua-code',
+    path: '/artikel/proyek/beranda-agamua-code/',
+    title: 'Beranda AGAMUA CODE: Ruang Digital untuk Komunitas Papua',
+    category: 'Proyek Papua',
+    excerpt: 'Mengenal beranda AGAMUA CODE yang memperkenalkan komunitas, menampilkan karya, dan membuka jalur untuk terhubung.',
+    minutes: 6,
+    image: '../assets/img/proyek-beranda-agamuacode.png',
+    imageAlt: 'Tampilan beranda website AGAMUA CODE',
+    icon: 'fa-house',
+    sections: [
+      { heading: 'Pintu masuk ke AGAMUA CODE', text: 'Beranda ini menjadi titik awal untuk mengenal AGAMUA CODE dan kegiatannya. Pengunjung dapat menemukan pengenalan komunitas, menjelajahi karya digital, serta menuju informasi dan kanal kontak.' },
+      { heading: 'Karya komunitas ditampilkan dengan jelas', text: 'Bagian proyek menampilkan karya dengan gambar dan ringkasan tersendiri, sehingga pengunjung dapat membedakan proyek komunitas, organisasi, dan kebutuhan lokal. Tautan menuju cerita proyek memberi konteks lebih lanjut.' },
+      { heading: 'Navigasi yang mengarahkan pengunjung', text: 'Navigasi utama menghubungkan beranda dengan halaman tentang, layanan, proyek, artikel, dan kontak. Susunan tersebut membantu pengunjung bergerak dari pengenalan menuju informasi yang mereka butuhkan.' },
+      { heading: 'Pengalaman lintas ukuran layar', text: 'Tata letak dan kartu proyek menyesuaikan lebar layar melalui aturan responsif. Struktur ini menjaga konten tetap terbaca dan navigasi tetap mudah digunakan pada desktop, tablet, maupun ponsel.' },
+      { heading: 'Dibangun untuk terus berkembang', text: 'Beranda berfungsi sebagai gambaran komunitas sekaligus pintu menuju karya yang terus bertambah. Setiap proyek dapat memiliki visual dan cerita sendiri agar portofolio terasa lebih beragam dan mudah dijelajahi.' }
+    ]
+  },
+  {
     slug: 'website-sacode',
     path: '/artikel/proyek/website-sacode/',
     title: 'Website Komunitas SaCode: Ruang Digital untuk Coding di Papua',

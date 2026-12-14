@@ -100,6 +100,7 @@
       <li><a href="../" data-nav="beranda">Beranda</a></li>
       <li><a href="../tentang/" data-nav="tentang">Tentang</a></li>
       <li><a href="../keahlian/" data-nav="keahlian">Layanan</a></li>
+      <li><a href="../mitra/" data-nav="mitra">Mitra</a></li>
       <li><a href="../proyek/" data-nav="proyek">Portofolio</a></li>
       <li><a href="../artikel/" data-nav="artikel">Artikel</a></li>
       <li><a href="../kontak/" data-nav="kontak">Kontak</a></li>
@@ -155,20 +156,60 @@
       </div>
     </div>
 
-    <section class="contact-qr-section fade-in" aria-labelledby="contact-qr-title">
-      <div class="contact-qr-copy">
-        <span class="section-label on-dark">Kartu kontak digital</span>
-        <h2 id="contact-qr-title">Simpan kontak kami dengan mudah.</h2>
-        <p>Pindai QR menggunakan kamera ponsel atau unduh gambarnya untuk dibagikan. Untuk berdiskusi langsung, hubungi kami melalui WhatsApp.</p>
-        <div class="contact-qr-actions">
+    <section class="business-card-section contact-business-section fade-in" aria-labelledby="contact-card-title">
+      <header class="contact-business-heading">
+        <span class="section-label">Kartu nama</span>
+        <h2 id="contact-card-title">Simpan Kontak Saya</h2>
+        <p>Kartu identitas digital Korius Wenda, Founder &amp; Developer AGAMUA CODE. Unduh PNG untuk membagikan kedua sisi kartu atau PDF dua halaman yang siap dicetak.</p>
+        <div class="contact-business-actions">
           <a href="https://wa.me/6285254175093" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat WhatsApp</a>
-          <a href="../assets/downloads/QR-Korius-Wenda.png" download class="btn btn-ghost"><i class="fa-solid fa-qrcode" aria-hidden="true"></i> Unduh QR</a>
+          <button class="btn btn-outline" type="button" data-contact-card-download="png" aria-describedby="contact-card-download-status"><i class="fa-solid fa-image" aria-hidden="true"></i> Unduh Kartu PNG</button>
+          <button class="btn btn-outline" type="button" data-contact-card-download="pdf" aria-describedby="contact-card-download-status"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Unduh Kartu PDF</button>
         </div>
+        <p class="contact-business-status" id="contact-card-download-status" role="status" aria-live="polite"></p>
+      </header>
+
+      <div class="business-card-preview" aria-label="Tampilan kartu nama depan dan belakang">
+        <figure class="business-card-figure">
+          <article class="business-card-side card-front" aria-label="Sisi depan kartu nama Korius Wenda">
+            <div class="card-front-copy">
+              <small class="card-kicker">WEB DEVELOPER · UI/UX DESIGNER</small>
+              <strong>Korius Wenda</strong>
+              <div class="card-name-line" aria-hidden="true"></div>
+              <div class="card-front-details">
+                <a href="tel:+6285254175093"><i class="fa-solid fa-phone" aria-hidden="true"></i> +62 852-5417-5093</a>
+                <a href="mailto:koriuswenda@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> koriuswenda@gmail.com</a>
+                <a href="https://github.com/koriuswenda" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> github.com/koriuswenda</a>
+                <a href="https://www.linkedin.com/in/korius-wenda" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> in/korius-wenda</a>
+                <a href="https://instagram.com/korius.wenda" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @korius.wenda</a>
+                <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Papua, Indonesia</span>
+              </div>
+            </div>
+            <img class="card-photo card-photo-front" src="../assets/img/founder.jpg" alt="Korius Wenda, Founder &amp; Developer AGAMUA CODE" width="512" height="512" loading="lazy" />
+          </article>
+          <figcaption>Depan</figcaption>
+        </figure>
+
+        <figure class="business-card-figure">
+          <article class="business-card-side card-back" aria-label="Sisi belakang kartu nama Korius Wenda">
+            <div class="card-back-qr-wrap">
+              <img class="card-qr" src="../assets/downloads/QR-Korius-Wenda.png" alt="QR untuk menyimpan kontak Korius Wenda" width="800" height="800" loading="lazy" />
+            </div>
+            <div class="card-back-brand">
+              <div class="card-back-title">
+                <img class="card-brand-logo" src="../img/agamuacode.png" alt="Logo AGAMUA CODE" width="64" height="64" loading="lazy" />
+                <div class="card-back-title-copy">
+                  <span>Founder &amp; Developer</span>
+                  <strong>Korius Wenda</strong>
+                </div>
+              </div>
+              <p>AGAMUA CODE · Komunitas teknologi dari Tanah Papua.</p>
+              <a class="card-back-site" href="https://agamuacode.github.io/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> agamuacode.github.io</a>
+            </div>
+          </article>
+          <figcaption>Belakang</figcaption>
+        </figure>
       </div>
-      <figure class="contact-qr-figure">
-        <div class="contact-qr-frame"><img src="../assets/downloads/QR-Korius-Wenda.png" alt="QR code kontak AGAMUA CODE" class="contact-qr-image" width="800" height="800" loading="lazy" /></div>
-        <figcaption>AGAMUA CODE <span>·</span> Tanah Papua, Indonesia</figcaption>
-      </figure>
     </section>
   </div>
 </div>
@@ -218,5 +259,8 @@
 </div>
 
 <script src="../js/main.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="../js/contact-card-download.js" defer></script>
 </body>
 </html>

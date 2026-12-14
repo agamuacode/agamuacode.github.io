@@ -39,6 +39,23 @@ navEl?.querySelectorAll('a').forEach(a => {
   });
 });
 
+const partnerTrack = document.getElementById('homePartnersTrack');
+const partnerMotionToggle = document.getElementById('homePartnersToggle');
+if (partnerTrack && partnerMotionToggle) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    partnerMotionToggle.hidden = true;
+  }
+  partnerMotionToggle.addEventListener('click', () => {
+    const paused = partnerMotionToggle.getAttribute('aria-pressed') !== 'true';
+    partnerTrack.classList.toggle('is-paused', paused);
+    partnerMotionToggle.setAttribute('aria-pressed', String(paused));
+    partnerMotionToggle.setAttribute('aria-label', paused ? 'Lanjutkan pergerakan logo mitra' : 'Jeda pergerakan logo mitra');
+    partnerMotionToggle.querySelector('span').textContent = paused ? 'Lanjutkan' : 'Jeda';
+    partnerMotionToggle.querySelector('i').classList.toggle('fa-pause', !paused);
+    partnerMotionToggle.querySelector('i').classList.toggle('fa-play', paused);
+  });
+}
+
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     navEl?.classList.remove('open');
