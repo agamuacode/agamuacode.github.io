@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#001135" />
+  <meta name="description" content="Baca panduan, cerita proyek, dan wawasan AGAMUA CODE tentang pengembangan web, teknologi digital, dan komunitas di Tanah Papua." />
+  <link rel="canonical" href="https://agamuacode.github.io/artikel/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://agamuacode.github.io/artikel/" />
+  <meta property="og:title" content="Artikel & Cerita Proyek — AGAMUA CODE" />
+  <meta property="og:description" content="Panduan praktis dan cerita proyek digital dari komunitas AGAMUA CODE di Tanah Papua." />
+  <meta property="og:image" content="https://agamuacode.github.io/img/agamuacode.png" />
+  <meta property="og:image:alt" content="AGAMUA CODE, komunitas teknologi dari Tanah Papua" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://agamuacode.github.io/artikel/" />
+  <meta name="twitter:title" content="Artikel & Cerita Proyek — AGAMUA CODE" />
+  <meta name="twitter:description" content="Panduan praktis dan cerita proyek digital dari komunitas AGAMUA CODE di Tanah Papua." />
+  <meta name="twitter:image" content="https://agamuacode.github.io/img/agamuacode.png" />
+  <meta name="twitter:image:alt" content="AGAMUA CODE, komunitas teknologi dari Tanah Papua" />
+  <title>Artikel & Wawasan Digital — AGAMUA CODE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body data-page="artikel">
+  <div id="loader" aria-label="Memuat halaman">
+    <div class="loader-wrap">
+      <div class="spinner"></div>
+      <img src="../img/agamuacode.png" alt="" class="loader-avatar" />
+    </div>
+  </div>
+
+  <nav role="navigation" aria-label="Navigasi utama">
+    <div class="nav-inner">
+      <a href="../" class="nav-logo">
+        <img src="../img/agamuacode.png" alt="" class="nav-avatar" width="52" height="52" />
+        <span class="nav-logo-text"><strong>AGAMUA CODE</strong><small>Komunitas Teknologi Papua</small></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../" data-nav="beranda">Beranda</a></li>
+        <li><a href="../tentang/" data-nav="tentang">Tentang</a></li>
+        <li><a href="../keahlian/" data-nav="keahlian">Layanan</a></li>
+        <li><a href="../proyek/" data-nav="proyek">Portofolio</a></li>
+        <li><a href="../artikel/" data-nav="artikel">Artikel</a></li>
+        <li><a href="../kontak/" data-nav="kontak">Kontak</a></li>
+      </ul>
+      <a href="https://wa.me/6285254175093" target="_blank" rel="noopener noreferrer" class="nav-cta">
+        <i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="articles-page">
+    <div class="articles-shell">
+      <header class="articles-hero">
+        <div class="articles-breadcrumb" aria-label="Breadcrumb">
+          <a href="../">Beranda</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>Artikel</span>
+        </div>
+        <p class="articles-eyebrow"><span></span> Wawasan digital dari Tanah Papua</p>
+        <h1>Ide, teknologi,<br /><em>dan masa depan digital.</em></h1>
+        <p class="articles-intro">Panduan praktis dan cerita seputar pengembangan web, teknologi, dan karya komunitas. Belajar satu langkah, lalu wujudkan ide berikutnya.</p>
+        <form class="articles-search" id="article-search-form" role="search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input id="article-search" type="search" placeholder="Cari artikel atau topik..." aria-label="Cari artikel" autocomplete="off" />
+          <button type="submit">Cari</button>
+        </form>
+        <div class="articles-hero-meta"><span><i class="fa-regular fa-file-lines"></i> Panduan &amp; cerita proyek</span><span><i class="fa-solid fa-location-dot"></i> Dari Tanah Papua</span></div>
+        <div class="articles-page-share">
+          <span>Bagikan halaman artikel</span>
+          <div class="share-toolbar" data-share-title="Artikel & Cerita Proyek — AGAMUA CODE">
+            <a data-share-platform="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Bagikan halaman artikel melalui WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a data-share-platform="facebook" target="_blank" rel="noopener noreferrer" aria-label="Bagikan halaman artikel melalui Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a data-share-platform="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Bagikan halaman artikel melalui LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <button type="button" data-share-copy aria-label="Salin tautan halaman artikel"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+            <span class="share-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </header>
+
+      <div id="articles-list-view">
+        <section class="articles-featured" id="article-featured" aria-label="Artikel pilihan"></section>
+
+        <div class="articles-content-grid">
+          <section class="articles-results" aria-labelledby="articles-heading">
+            <div class="articles-section-head">
+              <div><p class="articles-kicker">Jelajahi pengetahuan</p><h2 id="articles-heading">Artikel terbaru</h2></div>
+              <p id="articles-count" class="articles-count" role="status" aria-live="polite"></p>
+            </div>
+            <div class="articles-filters" id="articles-filters" aria-label="Filter kategori"></div>
+            <div class="articles-card-grid" id="articles-grid"></div>
+            <div class="articles-empty" id="articles-empty" hidden>
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <h3>Artikel belum ditemukan</h3>
+              <p>Coba kata kunci lain atau pilih kategori yang berbeda.</p>
+              <button type="button" id="articles-reset">Tampilkan semua artikel</button>
+            </div>
+          </section>
+
+          <aside class="articles-sidebar" aria-label="Jelajahi topik artikel">
+            <div class="articles-sidebar-card">
+              <p class="articles-kicker">Pilih bidang</p>
+              <h2>Jelajahi topik</h2>
+              <div id="articles-topics" class="articles-topics"></div>
+            </div>
+            <div class="articles-sidebar-cta">
+              <span class="articles-cta-icon"><i class="fa-solid fa-lightbulb"></i></span>
+              <h2>Punya ide digital?</h2>
+              <p>Mari diskusikan kebutuhan dan langkah awal proyekmu bersama kami.</p>
+              <a href="../kontak/">Mulai percakapan <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <article id="article-detail-view" class="article-detail" hidden></article>
+    </div>
+  </main>
+
+  <footer role="contentinfo" class="has-grid-dark">
+    <div class="flex justify-center gap-8 mb-4 flex-wrap">
+      <a href="https://github.com/agamuacode" target="_blank" rel="noopener noreferrer" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2"><i class="fa-brands fa-github"></i> GitHub</a>
+      <a href="https://instagram.com/agamuacode" target="_blank" rel="noopener noreferrer" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2"><i class="fa-brands fa-instagram"></i> Instagram</a>
+      <a href="mailto:agamuacode@gmail.com" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2"><i class="fa-solid fa-envelope"></i> Email</a>
+    </div>
+    <p>&copy; <span id="footerYear">2026</span> <strong>AGAMUA CODE</strong> &middot; Tanah Papua, Indonesia</p>
+  </footer>
+
+  <div class="floating-btns">
+    <a href="https://wa.me/6285254175093" target="_blank" rel="noopener noreferrer" class="float-btn wa" aria-label="Chat WhatsApp"><i class="fa-brands fa-whatsapp"></i><span class="float-label">WhatsApp</span></a>
+    <button id="backToTop" class="float-btn" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i><span class="float-label">Kembali ke Atas</span></button>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/share.js"></script>
+  <script src="../js/articles.js"></script>
+</body>
+</html>
