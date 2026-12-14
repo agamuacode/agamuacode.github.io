@@ -103,7 +103,7 @@ const articles = [
     excerpt: 'Mengenal beranda AGAMUA CODE yang memperkenalkan komunitas, menampilkan karya, dan membuka jalur untuk terhubung.',
     minutes: 6,
     image: '../assets/img/proyek-beranda-agamuacode.png',
-    imageAlt: 'Tampilan beranda website AGAMUA CODE',
+    imageAlt: 'Tangkapan layar tampilan terbaru beranda AGAMUA CODE',
     icon: 'fa-house',
     sections: [
       { heading: 'Pintu masuk ke AGAMUA CODE', text: 'Beranda ini menjadi titik awal untuk mengenal AGAMUA CODE dan kegiatannya. Pengunjung dapat menemukan pengenalan komunitas, menjelajahi karya digital, serta menuju informasi dan kanal kontak.' },
