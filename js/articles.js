@@ -151,6 +151,8 @@ const articles = [
   }
 ];
 
+articles.sort((first, second) => Number(second.category === 'Proyek Papua') - Number(first.category === 'Proyek Papua'));
+
 const listView = document.getElementById('articles-list-view');
 const detailView = document.getElementById('article-detail-view');
 const featuredSection = document.getElementById('article-featured');
@@ -183,7 +185,7 @@ function articleCard(article, featured = false) {
   const routeAttribute = articleRouteAttribute(article);
   if (featured) {
     return `<a class="articles-featured-card" href="${escapeHtml(href)}" ${routeAttribute}>
-      <span class="articles-featured-image">${image}<span class="articles-featured-badge">Pilihan editor</span></span>
+      <span class="articles-featured-image">${image}<span class="articles-featured-badge">Pilihan proyek</span></span>
       <span class="articles-featured-copy"><span class="articles-category">${escapeHtml(article.category)}</span>
         <strong>${escapeHtml(article.title)}</strong><span class="articles-featured-excerpt">${escapeHtml(article.excerpt)}</span>
         <span class="articles-read-link">Baca artikel <i class="fa-solid fa-arrow-right"></i></span>
