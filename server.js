@@ -25,8 +25,8 @@ const DB = {
       label: 'Pendiri',
       name: 'Korius Wenda, S.Kom.',
       title: 'Founder & Developer AgamuaCode Community',
-      photo: 'assets/img/founder-1.jpg',
-      photo2: 'assets/img/th-founder-2.jpg',
+      photo: 'assets/img/Korius-wenda.jpg',
+      photo2: 'assets/img/Korius-wenda.jpg',
       bio: 'Staf dosen STTB Papua, developer, dan konsultan IT lulusan Sistem Informasi Universitas Cenderawasih. Ia mendirikan AGAMUA CODE, komunitas yang tumbuh dari keinginan belajar coding bersama-sama.',
       facts: ['Staf dosen STTB Papua', 'Developer dan konsultan IT', 'Lulusan Sistem Informasi, Universitas Cenderawasih', 'Founder AgamuaCode Community'],
       works: [
@@ -56,7 +56,7 @@ const DB = {
     ],
   },
   team: [
-    { name: 'Korius Wenda, S.Kom.', role: 'Founder & Developer', hue: 222, photo: 'assets/img/avatar.jpg', bio: 'Staf dosen STTB Papua, developer, dan konsultan IT lulusan Sistem Informasi Universitas Cenderawasih.', skills: ['Sistem Informasi', 'Konsultan IT', 'Pengajar'] },
+    { name: 'Korius Wenda, S.Kom.', role: 'Founder & Developer', hue: 222, photo: 'assets/img/Korius-wenda.jpg', bio: 'Staf dosen STTB Papua, developer, dan konsultan IT lulusan Sistem Informasi Universitas Cenderawasih.', skills: ['Sistem Informasi', 'Konsultan IT', 'Pengajar'] },
     { name: 'Maria Kogoya', role: 'Mentor Front-end', hue: 340, bio: 'Suka desain antarmuka yang rapi, cepat, dan mudah diakses.', skills: ['Front-end', 'Antarmuka', 'Aksesibilitas'] },
     { name: 'Yosua Wenda', role: 'Mentor Back-end', hue: 160, bio: 'Membimbing peserta membuat API dan database dari nol.', skills: ['Back-end', 'API', 'Database'] },
   ],
@@ -70,16 +70,16 @@ const DB = {
     { id: 12, title: 'Gabung komunitas coding di Tanah Papua', category: 'Poster', hue: 330, image: 'assets/img/gabung-komunitas.jpg', thumb: 'assets/img/th-gabung-komunitas.jpg', description: 'Poster ajakan bergabung dengan komunitas coding di Tanah Papua.' },
     { id: 14, title: 'Profil Akademik STT Baptis di Tanah Papua', category: 'Proyek', hue: 215, image: 'assets/img/proyek-sttb-profil.jpg', thumb: 'assets/img/th-proyek-sttb-profil.jpg', description: 'Sistem informasi profil akademik STT Baptis di Tanah Papua, tampil di laptop dan ponsel. Dibangun oleh AGAMUA CODE Community.' },
     { id: 15, title: 'Portal Akademik STTB', category: 'Proyek', hue: 200, image: 'assets/img/proyek-sttb-portal.jpg', thumb: 'assets/img/th-proyek-sttb-portal.jpg', description: 'Halaman login Portal Akademik Sekolah Tinggi Teologi Baptis di Tanah Papua.' },
-    { id: 16, title: 'Potret founder', category: 'Founder', hue: 140, image: 'assets/img/founder-1.jpg', thumb: 'assets/img/th-founder-1.jpg', description: 'Korius Wenda, S.Kom., founder AGAMUA CODE.' },
+    { id: 16, title: 'Potret founder', category: 'Founder', hue: 140, image: 'assets/img/Korius-wenda.jpg', thumb: 'assets/img/Korius-wenda.jpg', description: 'Korius Wenda, S.Kom., founder AGAMUA CODE.' },
     { id: 13, title: 'Suasana kegiatan', category: 'Acara', hue: 235, image: 'assets/img/kegiatan-1.jpg', thumb: 'assets/img/th-kegiatan-1.jpg', description: 'Suasana kegiatan di ruang pertemuan, diiringi gitar elektrik dan keyboard.' },
-    { id: 17, title: 'Potret founder santai', category: 'Founder', hue: 120, image: 'assets/img/founder-2.jpg', thumb: 'assets/img/th-founder-2.jpg', description: 'Korius Wenda, S.Kom., founder AGAMUA CODE, di sela kegiatan.' },
+    { id: 17, title: 'Potret founder santai', category: 'Founder', hue: 120, image: 'assets/img/Korius-wenda.jpg', thumb: 'assets/img/Korius-wenda.jpg', description: 'Korius Wenda, S.Kom., founder AGAMUA CODE, di sela kegiatan.' },
     { id: 18, title: 'Ruang kerja developer', category: 'Proyek', hue: 215, image: 'assets/img/ruang-kerja.jpg', thumb: 'assets/img/th-ruang-kerja.jpg', description: 'Ruang kerja dengan tiga layar untuk mengembangkan proyek komunitas.' },
     { id: 19, title: 'Momen komunitas', category: 'Acara', hue: 160, image: 'assets/img/momen-1.jpg', thumb: 'assets/img/th-momen-1.jpg', description: 'Dokumentasi kebersamaan anggota komunitas.' },
     { id: 20, title: 'Poster gabung komunitas, versi merah', category: 'Poster', hue: 340, image: 'assets/img/gabung-komunitas-2.jpg', thumb: 'assets/img/th-gabung-komunitas-2.jpg', description: 'Versi lain poster ajakan bergabung dengan komunitas coding di Tanah Papua.' },
     { id: 21, title: 'Situs STT Baptis di Tanah Papua', category: 'Proyek', hue: 205, image: 'assets/img/proyek-sttb-website.jpg', thumb: 'assets/img/th-proyek-sttb-website.jpg', description: 'Tampilan halaman utama situs STT Baptis di Tanah Papua.' },
-    { id: 22, title: 'Potret founder di luar ruangan', category: 'Founder', hue: 130, image: 'assets/img/founder-3.jpg', thumb: 'assets/img/th-founder-3.jpg', description: 'Korius Wenda, S.Kom., founder AGAMUA CODE.' },
+    { id: 22, title: 'Potret founder', category: 'Founder', hue: 130, image: 'assets/img/Korius-wenda.jpg', thumb: 'assets/img/Korius-wenda.jpg', description: 'Korius Wenda, S.Kom., founder AGAMUA CODE.' },
     { id: 9, title: 'Profil singkat founder', category: 'Founder', hue: 222, image: 'assets/img/profil-singkat.jpg', thumb: 'assets/img/th-profil-singkat.jpg', description: 'Korius Wenda, S.Kom. — staf dosen STTB Papua, developer, konsultan IT, dan founder AgamuaCode Community.' },
-    { id: 10, title: 'Founder AgamuaCode', category: 'Founder', hue: 200, image: 'assets/img/founder.jpg', thumb: 'assets/img/th-founder.jpg', description: 'Korius Wenda, pendiri komunitas dan pengajar di AGAMUA CODE.' },
+    { id: 10, title: 'Founder AgamuaCode', category: 'Founder', hue: 200, image: 'assets/img/Korius-wenda.jpg', thumb: 'assets/img/Korius-wenda.jpg', description: 'Korius Wenda, pendiri komunitas dan pengajar di AGAMUA CODE.' },
     { id: 11, title: 'Ucapan terima kasih', category: 'Poster', hue: 40, image: 'assets/img/terimakasih.jpg', thumb: 'assets/img/th-terimakasih.jpg', description: 'Sampai jumpa di sesi diskusi berikutnya.' },
     { id: 1, title: 'Kelas perdana', category: 'Kelas', hue: 222, description: 'Sesi pertama Dasar Web dengan 40 peserta.' },
     { id: 2, title: 'Belajar Git', category: 'Kelas', hue: 190, description: 'Latihan branch dan pull request langsung di kelas.' },
@@ -96,7 +96,7 @@ const DB = {
     { image: 'assets/img/proyek-sttb-portal.jpg', alt: 'Halaman login Portal Akademik STT Baptis di Tanah Papua' },
     { image: 'assets/img/kegiatan-1.jpg', alt: 'Suasana kegiatan dengan gitar elektrik dan keyboard' },
     { image: 'assets/img/profil-singkat.jpg', alt: 'Profil singkat Korius Wenda, S.Kom., founder AgamuaCode Community' },
-    { image: 'assets/img/founder.jpg', alt: 'Foto Korius Wenda, founder dan developer AgamuaCode' },
+    { image: 'assets/img/Korius-wenda.jpg', alt: 'Foto Korius Wenda, founder dan developer AgamuaCode' },
     { image: 'assets/img/terimakasih.jpg', alt: 'Poster terima kasih atas perhatian Anda, sampai jumpa di sesi diskusi berikutnya' },
   ],
   videos: [
@@ -185,7 +185,8 @@ http.createServer((req, res) => {
     return api(req, res, url.pathname.slice(5).split('/').filter(Boolean), url).catch(() => json(res, 500, { error: 'Kesalahan server.' }));
   }
   const rel = url.pathname === '/' ? 'index.html' : decodeURIComponent(url.pathname).replace(/^\/+/, '');
-  const file = path.join(ROOT, rel);
+  let file = path.join(ROOT, rel);
+  if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
   const allowed = file.startsWith(ROOT + path.sep) && !file.startsWith(path.join(ROOT, 'data')) && !/server\.js$|package\.json$/.test(file);
   fs.stat(file, (err, st) => {
     if (err || !st.isFile() || !allowed) { res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); return res.end('404 Tidak ditemukan'); }

@@ -1,140 +1,242 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Komunitas Coding – AGAMUA CODE</title>
-<meta name="description" content="AGAMUA CODE adalah komunitas coding tempat belajar, berbagi, dan membangun proyek bersama.">
-<meta property="og:title" content="AGAMUA CODE – Komunitas Coding">
-<meta property="og:image" content="logo.png">
-<meta name="theme-color" content="#0b3d91">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary Meta Tags -->
+  <title>AGAMUA CODE | Web Developer, UI/UX Designer & Konsultan IT — Tanah Papua, Indonesia</title>
+  <meta name="title" content="AGAMUA CODE | Web Developer, UI/UX Designer & Konsultan IT — Tanah Papua, Indonesia" />
+  <meta name="description" content="Portfolio AGAMUA CODE — Web Developer, Vibe Coding Trainer, dan Computer Literacy Trainer dari Tanah Papua, Indonesia. Spesialis HTML, CSS, JavaScript, desain identitas visual, dan pelatihan pemrograman untuk produk lokal dan komunitas digital Papua." />
+  <meta name="keywords" content="AGAMUA CODE, web developer Papua, graphic designer Papua, junior web developer, portfolio, vibe coding trainer, computer literacy trainer, EasySyntax, desain web Papua, HTML CSS JavaScript, freelance developer Indonesia, pelatihan coding Papua" />
+  <meta name="author" content="AGAMUA CODE" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="language" content="Indonesian" />
+  <meta name="theme-color" content="#071526" />
+  <link rel="canonical" href="https://agamuacode.github.io/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="img/agamuacode.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="img/agamuacode.png" />
+  <link rel="apple-touch-icon" href="img/agamuacode.png" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://agamuacode.github.io/" />
+  <meta property="og:title" content="AGAMUA CODE | Web Developer, UI/UX Designer & Konsultan IT" />
+  <meta property="og:description" content="Portfolio AGAMUA CODE — Web Developer, Vibe Coding Trainer, dan Computer Literacy Trainer dari Tanah Papua, Indonesia. Spesialis HTML, CSS, JavaScript, desain identitas visual, dan pelatihan pemrograman untuk produk lokal dan komunitas digital Papua." />
+  <meta property="og:image" content="https://agamuacode.github.io/img/Korius-wenda.jpg" />
+  <meta property="og:image:secure_url" content="https://agamuacode.github.io/img/Korius-wenda.jpg" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="AGAMUA CODE — Web Developer, UI/UX Designer & Konsultan IT dari Tanah Papua, Indonesia" />
+  <meta property="og:site_name" content="AGAMUA CODE Portfolio" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://agamuacode.github.io/" />
+  <meta name="twitter:title" content="AGAMUA CODE | Web Developer, UI/UX Designer & Konsultan IT" />
+  <meta name="twitter:description" content="Portfolio AGAMUA CODE — Web Developer, Vibe Coding Trainer, dan Computer Literacy Trainer dari Tanah Papua, Indonesia. Spesialis HTML, CSS, JavaScript, desain identitas visual, dan pelatihan pemrograman untuk produk lokal dan komunitas digital Papua." />
+  <meta name="twitter:image" content="https://agamuacode.github.io/img/Korius-wenda.jpg" />
+  <meta name="twitter:image:alt" content="AGAMUA CODE — Web Developer, UI/UX Designer & Konsultan IT dari Tanah Papua, Indonesia" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "AGAMUA CODE",
+    "jobTitle": "Web Developer, UI/UX Designer & Konsultan IT",
+    "description": "Junior Web Developer & Graphic Designer dari Tanah Papua, Indonesia. Spesialis HTML, CSS, JavaScript, dan desain identitas visual.",
+    "url": "https://agamuacode.github.io",
+    "image": "https://agamuacode.github.io/img/Korius-wenda.jpg",
+    "email": "agamuacode@gmail.com",
+    "telephone": "6285254175093",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kota Papua",
+      "addressRegion": "Papua",
+      "addressCountry": "ID"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Sistem Informasi"
+    },
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "Laravel", "MySQL", "Graphic Design", "Visual Identity", "Responsive Web Design", "Canva", "Figma"],
+    "sameAs": [
+      "https://github.com/agamuacode",
+      "https://www.linkedin.com/company/agamuacode",
+      "https://github.com/agamuacode",
+      "https://instagram.com/agamuacode",
+      "https://wa.me/6285254175093"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AGAMUA CODE Portfolio",
+    "url": "https://agamuacode.github.io",
+    "description": "Portfolio website AGAMUA CODE — Web Developer, UI/UX Designer & Konsultan IT dari Tanah Papua, Indonesia.",
+    "author": {
+      "@type": "Person",
+      "name": "AGAMUA CODE"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"DM Serif Display"', 'serif'],
+            body: ['"DM Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Gaya bersama -->
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body data-page="home">
+<body data-page="beranda" data-hero="dark">
+
+<script>
+  (function () {
+    var map = { 'about-wrap': 'tentang/', about: 'tentang/', skills: 'keahlian/', 'projects-wrap': 'proyek/', projects: 'proyek/', 'contact-wrap': 'kontak/', contact: 'kontak/' };
+    var t = map[location.hash.slice(1)];
+    if (t) location.replace(t);
+  })();
+</script>
+
+<div id="loader" aria-label="Memuat halaman">
+  <div class="loader-wrap">
+    <div class="spinner"></div>
+    <img src="img/agamuacode.png" alt="" class="loader-avatar" />
+  </div>
+</div>
+
+
+<nav role="navigation" aria-label="Navigasi utama">
+  <div class="nav-inner">
+    <a href="./" class="nav-logo">
+      <img src="img/agamuacode.png" alt="" class="nav-avatar" width="52" height="52" />
+      <span class="nav-logo-text"><strong>AGAMUA CODE</strong><small>Komunitas Teknologi Papua</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="./" data-nav="beranda" class="active" aria-current="page">Beranda</a></li>
+      <li><a href="tentang/" data-nav="tentang">Tentang</a></li>
+      <li><a href="keahlian/" data-nav="keahlian">Layanan</a></li>
+      <li><a href="proyek/" data-nav="proyek">Portofolio</a></li>
+      <li><a href="playlist.html" data-nav="artikel">Artikel</a></li>
+      <li><a href="kontak/" data-nav="kontak">Kontak</a></li>
+    </ul>
+    <a href="https://wa.me/6285254175093" target="_blank" rel="noopener noreferrer" class="nav-cta">
+      <i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
 <main>
 
-  <!-- Bentuk gunung dipakai bersama oleh semua slide banner -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <defs>
-      <g id="bn-mountains">
-        <path d="M0 390 L150 270 L230 320 L380 190 L470 270 L620 130 L720 250 L860 180 L980 290 L1100 220 L1200 310 V520 H0Z" style="fill:var(--m1)"/>
-        <path d="M620 130 L568 188 L598 178 L620 204 L650 178 L682 190Z M380 190 L346 232 L370 224 L386 242 L406 222 L422 234Z M860 180 L832 214 L852 208 L862 222 L878 206 L892 214Z" style="fill:var(--snow);opacity:.92"/>
-        <path d="M0 445 L200 335 L330 395 L520 305 L700 405 L900 315 L1050 395 L1200 345 V520 H0Z" style="fill:var(--m2)"/>
-        <path d="M0 490 Q300 450 600 485 T1200 470 V520 H0Z" style="fill:var(--m3)"/>
-        <path d="M235 478 L270 440 L305 478Z" fill="#e2bd72"/>
-        <rect x="243" y="478" width="54" height="22" fill="#8a5a2b"/>
-      </g>
-    </defs>
-  </svg>
 
-  <!-- BANNER UTAMA: slideshow layar penuh, langsung di halaman -->
-  <section class="banner" id="banner" aria-roledescription="carousel" aria-label="Banner utama AGAMUA CODE" tabindex="-1">
-
-    <article class="bn-slide bn-1 active" aria-roledescription="slide" aria-label="1 dari 3">
-      <div class="bn-bg" aria-hidden="true">
-        <i class="bn-sun"></i>
-        <svg class="bn-scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice"><use href="#bn-mountains"/></svg>
-        <span class="bn-glyph g1">&lt;/&gt;</span>
-      </div>
-      <div class="bn-overlay" aria-hidden="true"></div>
-      <div class="bn-copy">
-        <h2 class="bn-title">Belajar coding <span>dari Jayawijaya</span></h2>
-        <div class="cta bn-actions">
-          <a class="btn primary" href="#video">Tonton video belajar</a>
-          <a class="btn glass" href="programkursus.html">Lihat program</a>
+<div id="home-wrap" class="page">
+  <section id="home" class="page-inner max-w-[1200px] mx-auto px-[5%] py-12 relative z-10" aria-label="Beranda">
+    <div class="hero-grid grid grid-cols-[1fr_auto] gap-16 items-center mb-12">
+      <div>
+        <span class="hero-label">Komunitas Coding & Pengembangan Digital</span>
+        <h1 class="hero-title">Belajar, berkarya,<br><span class="italic">AGAMUA CODE</span></h1>
+        <p class="hero-sub">Membangun solusi digital responsif dari Tanah Papua, Indonesia — menggabungkan kode, kreativitas, dan identitas lokal.</p>
+        <div class="hero-cta flex gap-3 flex-wrap">
+          <a href="proyek/" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Lihat Karya</a>
+          <a href="kontak/" class="btn btn-ghost"><i class="fa-solid fa-paper-plane"></i> Gabung Komunitas</a>
         </div>
       </div>
-    </article>
-
-    <article class="bn-slide bn-2" aria-roledescription="slide" aria-label="2 dari 3">
-      <div class="bn-bg" aria-hidden="true">
-        <i class="bn-sun"></i>
-        <svg class="bn-scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice"><use href="#bn-mountains"/></svg>
-        <span class="bn-glyph g1">HTML</span>
-      </div>
-      <div class="bn-overlay" aria-hidden="true"></div>
-      <div class="bn-copy">
-        <h2 class="bn-title">Dari nol <span>jadi karya digital</span></h2>
-        <div class="cta bn-actions">
-          <a class="btn primary" href="programkursus.html">Mulai belajar</a>
-          <a class="btn glass" href="tentang.html">Tentang kami</a>
+      <div class="hero-image-wrap flex justify-center items-center pr-3">
+        <div class="hero-img-frame">
+          <img src="img/agamuacode-hero.png" alt="Logo AGAMUA CODE" width="260" height="320" loading="eager" />
         </div>
       </div>
-    </article>
+    </div>
 
-    <article class="bn-slide bn-3" aria-roledescription="slide" aria-label="3 dari 3">
-      <div class="bn-bg" aria-hidden="true">
-        <i class="bn-sun"></i>
-        <svg class="bn-scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice"><use href="#bn-mountains"/></svg>
-        <span class="bn-glyph g1">Git</span>
+    <!-- CTA portofolio -->
+    <div class="survey-cta" aria-label="Ajakan mengisi survei AI">
+      <div class="survey-cta-icon" aria-hidden="true"><i class="fa-solid fa-square-poll-vertical"></i></div>
+      <div class="survey-cta-text">
+        <span class="section-label on-dark">Proyek & pembelajaran</span>
+        <h2>Belajar Coding Melalui Proyek Nyata</h2>
+        <p>Eksplorasi proyek gereja, kesehatan, organisasi, UMKM, akademik, dan komunitas yang telah saya kembangkan.</p>
       </div>
-      <div class="bn-overlay" aria-hidden="true"></div>
-      <div class="bn-copy">
-        <h2 class="bn-title">Teknologi <span>membuka peluang</span></h2>
-        <div class="cta bn-actions">
-          <a class="btn primary" href="kontak.html">Gabung komunitas</a>
-          <a class="btn glass" href="#video">Video belajar</a>
-        </div>
+      <div class="survey-cta-actions">
+        <a href="proyek/" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Lihat Proyek</a>
+        <a href="kontak/" class="btn btn-ghost"><i class="fa-solid fa-users"></i> Gabung</a>
       </div>
-    </article>
+    </div>
+  </section>
+</div>
 
-    <button class="bn-arrow bn-prev" type="button" aria-label="Slide sebelumnya">‹</button>
-    <button class="bn-arrow bn-next" type="button" aria-label="Slide berikutnya">›</button>
-    <div class="bn-dots" aria-label="Pilih slide"></div>
-    <button class="bn-pp" type="button" aria-label="Jeda slideshow">❚❚</button>
-  </section>
-
-  <section class="hero">
-    <div class="hero-text">
-      <h1>Belajar coding bareng, dari nol sampai jadi karya.</h1>
-      <p>AGAMUA CODE adalah komunitas coding yang membantu pemula dan developer muda membangun keterampilan lewat kelas, proyek nyata, dan mentor yang mau menemani.</p>
-      <div class="cta">
-        <a href="programkursus.html" class="btn primary">Lihat program kursus</a>
-        <a href="kontak.html" class="btn">Gabung komunitas</a>
-      </div>
-      <ul class="stats" id="stats"></ul>
-    </div>
-    <div class="hero-visual">
-      <img class="hero-logo" src="logo.png" width="512" height="512" alt="Logo AGAMUA CODE">
-    <div class="editor" aria-hidden="true">
-      <div class="editor-bar"><i></i><i></i><i></i><b>agamua.js</b></div>
-      <pre id="typed"></pre>
-    </div>
-    </div>
-  </section>
-  <section class="section">
-    <h2 class="center">Sorotan komunitas</h2>
-    <div class="slider-wrap"><div class="slider" id="slider"></div></div>
-  </section>
-  <section class="section alt">
-    <h2>Program unggulan</h2>
-    <p class="lead">Tiga kelas yang paling banyak diambil anggota baru.</p>
-    <div class="grid" id="courses" data-limit="3"></div>
-    <p class="more"><a class="btn" href="programkursus.html">Lihat semua program</a></p>
-  </section>
-  <section class="section" id="karya">
-    <h2>Karya komunitas</h2>
-    <p class="lead">Proyek nyata yang dikerjakan AGAMUA CODE Community, salah satunya untuk STT Baptis di Tanah Papua.</p>
-    <div class="showcase">
-      <a class="sc-item" href="galeri.html#g-14"><img src="assets/img/proyek-sttb-profil.jpg" alt="Profil Akademik STT Baptis di Tanah Papua tampil di laptop dan ponsel" width="940" height="788" loading="lazy"><span><small>Proyek</small><b>Profil Akademik STT Baptis di Tanah Papua</b></span></a>
-      <a class="sc-item" href="galeri.html#g-15"><img src="assets/img/proyek-sttb-portal.jpg" alt="Halaman login Portal Akademik STT Baptis di Tanah Papua" width="1366" height="633" loading="lazy"><span><small>Proyek</small><b>Portal Akademik STTB</b></span></a>
-    </div>
-    <p class="more"><a class="btn" href="galeri.html">Lihat semua di galeri</a></p>
-  </section>
-  <section class="section" id="video">
-    <h2>Video belajar</h2>
-    <p class="lead">Tonton materi singkat, lalu ikuti langkahnya di komputermu.</p>
-    <div class="vgrid" id="videos"></div>
-  </section>
-  <section class="band">
-    <h2>Siap menulis kode pertamamu?</h2>
-    <p>Tidak perlu pengalaman. Kirim pesan dan kami bantu pilih kelas yang cocok.</p>
-    <a class="btn primary" href="kontak.html">Gabung komunitas</a>
-  </section>
 </main>
-<script src="script.js"></script>
+
+
+<footer role="contentinfo" class="has-grid-dark">
+  <div class="flex justify-center gap-8 mb-4 flex-wrap">
+    <a href="https://github.com/agamuacode" target="_blank" rel="noopener noreferrer" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2">
+      <i class="fa-brands fa-github"></i> GitHub
+    </a>
+    <a href="https://www.linkedin.com/company/agamuacode" target="_blank" rel="noopener noreferrer" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2">
+      <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+    </a>
+    <a href="https://instagram.com/agamuacode" target="_blank" rel="noopener noreferrer" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2">
+      <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+    <a href="mailto:agamuacode@gmail.com" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2">
+      <i class="fa-solid fa-envelope"></i> Email
+    </a>
+    <a href="https://wa.me/6285254175093" target="_blank" rel="noopener noreferrer" class="text-[0.82rem] text-[--dark-muted] hover:text-[--accent-lit] transition-colors flex items-center gap-2">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+  <p>&copy; 2026 <strong>AGAMUA CODE</strong> &middot; Tanah Papua, Indonesia</p>
+</footer>
+
+
+<div class="floating-btns">
+  <a href="https://instagram.com/agamuacode" target="_blank" rel="noopener noreferrer" class="float-btn instagram" aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+    <span class="float-label">Instagram</span>
+  </a>
+  <a href="https://wa.me/6285254175093" target="_blank" rel="noopener noreferrer" class="float-btn wa" aria-label="Chat WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="float-label">WhatsApp</span>
+  </a>
+  <a href="https://github.com/agamuacode" target="_blank" rel="noopener noreferrer" class="float-btn ghost" aria-label="GitHub">
+    <i class="fa-brands fa-github"></i>
+    <span class="float-label">GitHub</span>
+  </a>
+  <button id="backToTop" class="float-btn" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+    <span class="float-label">Kembali ke Atas</span>
+  </button>
+</div>
+
+<script src="js/main.js"></script>
 </body>
 </html>
