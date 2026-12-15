@@ -173,15 +173,16 @@ articles.sort((first, second) => Number(second.category === 'Proyek Papua') - Nu
 
 const listView = document.getElementById('articles-list-view');
 const detailView = document.getElementById('article-detail-view');
-const featuredSection = document.getElementById('article-featured');
 const searchInput = document.getElementById('article-search');
 const grid = document.getElementById('articles-grid');
 const filters = document.getElementById('articles-filters');
-const topicList = document.getElementById('articles-topics');
+const pagination = document.getElementById('articles-pagination');
 const emptyState = document.getElementById('articles-empty');
 const articleCategories = [...new Set(articles.map((article) => article.category))];
+const articlesPerPage = 9;
 let activeCategory = 'Semua topik';
 let searchTerm = '';
+let currentPage = 1;
 
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (char) => ({
@@ -197,36 +198,58 @@ function articleRouteAttribute(article) {
   return article.path ? '' : `data-article="${escapeHtml(article.slug)}"`;
 }
 
-function articleCard(article, featured = false) {
+function articleCard(article) {
   const image = `<img src="${escapeHtml(article.image)}" alt="${escapeHtml(article.imageAlt)}" loading="lazy" />`;
   const href = articleHref(article);
   const routeAttribute = articleRouteAttribute(article);
-  if (featured) {
-    return `<a class="articles-featured-card" href="${escapeHtml(href)}" ${routeAttribute}>
-      <span class="articles-featured-image">${image}<span class="articles-featured-badge">Pilihan proyek</span></span>
-      <span class="articles-featured-copy"><span class="articles-category">${escapeHtml(article.category)}</span>
-        <strong>${escapeHtml(article.title)}</strong><span class="articles-featured-excerpt">${escapeHtml(article.excerpt)}</span>
-        <span class="articles-read-link">Baca artikel <i class="fa-solid fa-arrow-right"></i></span>
-        <span class="articles-card-meta"><i class="fa-regular fa-clock"></i> ${article.minutes} menit membaca</span></span>
-    </a>`;
-  }
   return `<article class="articles-card">
-    <a class="articles-card-image" href="${escapeHtml(href)}" ${routeAttribute} tabindex="-1" aria-hidden="true">${image}<span><i class="fa-solid ${escapeHtml(article.icon)}"></i></span></a>
-    <div class="articles-card-copy"><span class="articles-category">${escapeHtml(article.category)}</span>
+    <a class="articles-card-image" href="${escapeHtml(href)}" ${routeAttribute} tabindex="-1" aria-hidden="true">${image}</a>
+    <div class="articles-card-copy">
       <h3><a href="${escapeHtml(href)}" ${routeAttribute}>${escapeHtml(article.title)}</a></h3>
       <p>${escapeHtml(article.excerpt)}</p>
-      <div class="articles-card-bottom"><span><i class="fa-regular fa-clock"></i> ${article.minutes} menit</span><a href="${escapeHtml(href)}" ${routeAttribute} aria-label="Baca: ${escapeHtml(article.title)}"><i class="fa-solid fa-arrow-right"></i></a></div>
+      <a class="articles-read-more" href="${escapeHtml(href)}" ${routeAttribute} aria-label="Baca selengkapnya: ${escapeHtml(article.title)}">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </div>
   </article>`;
+}
+
+function shareToolbar(article, articleUrl) {
+  return `<div class="article-detail-share"><span>Bagikan artikel</span><div class="share-toolbar" data-share-title="${escapeHtml(article.title)}" data-share-url="${escapeHtml(articleUrl)}">
+    <a data-share-platform="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+    <a data-share-platform="facebook" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+    <a data-share-platform="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+    <a data-share-platform="x" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+    <button type="button" data-share-copy aria-label="Salin tautan artikel"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+    <button type="button" data-share-native aria-label="Bagikan artikel dari perangkat ini"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></button>
+    <span class="share-status" role="status" aria-live="polite"></span>
+  </div></div>`;
+}
+
+function articleNavigationLink(article, label, direction) {
+  if (!article) return `<span class="article-navigation-empty"></span>`;
+  const href = articleHref(article);
+  const icon = direction === 'previous' ? 'fa-arrow-left' : 'fa-arrow-right';
+  return `<a href="${escapeHtml(href)}" ${articleRouteAttribute(article)} class="article-navigation-link article-navigation-${direction}">
+    <span><i class="fa-solid ${icon}" aria-hidden="true"></i> ${label}</span><strong>${escapeHtml(article.title)}</strong>
+  </a>`;
 }
 
 function renderFilters() {
   const categories = ['Semua topik', ...articleCategories];
   filters.innerHTML = categories.map((category) => `<button type="button" data-category="${escapeHtml(category)}" aria-pressed="${activeCategory === category}">${escapeHtml(category)}</button>`).join('');
-  topicList.innerHTML = articleCategories.map((category) => {
-    const count = articles.filter((article) => article.category === category).length;
-    return `<button type="button" data-category="${escapeHtml(category)}" aria-pressed="${activeCategory === category}"><span>${escapeHtml(category)}</span><b>${count}</b></button>`;
+}
+
+function renderPagination(totalPages) {
+  if (totalPages <= 1) {
+    pagination.hidden = true;
+    pagination.innerHTML = '';
+    return;
+  }
+  pagination.hidden = false;
+  const pageButtons = Array.from({ length: totalPages }, (_, index) => {
+    const page = index + 1;
+    return `<button type="button" data-page="${page}" aria-label="Halaman ${page}" aria-current="${currentPage === page ? 'page' : 'false'}">${page}</button>`;
   }).join('');
+  pagination.innerHTML = `<button type="button" data-page="${currentPage - 1}" ${currentPage === 1 ? 'disabled' : ''}>Sebelumnya</button>${pageButtons}<button type="button" data-page="${currentPage + 1}" ${currentPage === totalPages ? 'disabled' : ''}>Berikutnya</button>`;
 }
 
 function renderArticles() {
@@ -237,12 +260,15 @@ function renderArticles() {
     const text = `${article.title} ${article.category} ${article.excerpt} ${body}`.toLocaleLowerCase('id');
     return matchesCategory && (!query || text.includes(query));
   });
-  const showFeatured = !query && activeCategory === 'Semua topik';
-  featuredSection.hidden = !showFeatured;
   document.getElementById('articles-count').textContent = `${visible.length} artikel`;
-  grid.innerHTML = visible.filter((article) => !showFeatured || article !== articles[0]).map((article) => articleCard(article)).join('');
+  const totalPages = Math.ceil(visible.length / articlesPerPage);
+  if (!Number.isInteger(currentPage) || currentPage < 1) currentPage = 1;
+  currentPage = Math.min(currentPage, Math.max(totalPages, 1));
+  const start = (currentPage - 1) * articlesPerPage;
+  grid.innerHTML = visible.slice(start, start + articlesPerPage).map((article) => articleCard(article)).join('');
   emptyState.hidden = visible.length > 0;
   grid.hidden = visible.length === 0;
+  renderPagination(totalPages);
   renderFilters();
 }
 
@@ -304,28 +330,26 @@ function renderDetail(slug) {
     return;
   }
   const sections = article.sections.map((section) => `<section><h2>${escapeHtml(section.heading)}</h2><p>${escapeHtml(section.text)}</p></section>`).join('');
-  const related = articles.filter((item) => item.slug !== article.slug && item.category === article.category).slice(0, 2);
   const articleUrl = article.path ? new URL(article.path, location.href).href : location.href;
-  const shareToolbar = `<div class="article-share-block"><span>Bagikan artikel ini</span><div class="share-toolbar" data-share-title="${escapeHtml(article.title)}" data-share-url="${escapeHtml(articleUrl)}">
-      <a data-share-platform="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Bagikan artikel melalui WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-      <a data-share-platform="facebook" target="_blank" rel="noopener noreferrer" aria-label="Bagikan artikel melalui Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-      <a data-share-platform="x" target="_blank" rel="noopener noreferrer" aria-label="Bagikan artikel melalui X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
-      <a data-share-platform="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Bagikan artikel melalui LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-      <button type="button" data-share-copy aria-label="Salin tautan artikel"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <button type="button" data-share-native aria-label="Bagikan artikel dari perangkat ini"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></button>
-      <span class="share-status" role="status" aria-live="polite"></span>
-    </div></div>`;
-  detailView.innerHTML = `<a class="article-back-link" href="./" data-back-to-list><i class="fa-solid fa-arrow-left"></i> Semua artikel</a>
+  const articleIndex = articles.indexOf(article);
+  const related = articles.filter((item) => item.slug !== article.slug && item.category === article.category).slice(0, 3);
+  const recommended = related.length ? related : articles.filter((item) => item.slug !== article.slug).slice(0, 3);
+  detailView.innerHTML = `<nav class="article-detail-breadcrumb" aria-label="Breadcrumb"><a href="../">Beranda</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><a href="./">Artikel</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>${escapeHtml(article.title)}</span></nav>
     <header class="article-detail-header"><span class="articles-category">${escapeHtml(article.category)}</span><h1>${escapeHtml(article.title)}</h1>
-      <p>${escapeHtml(article.excerpt)}</p><div class="article-detail-meta"><span>AGAMUA CODE</span><span><i class="fa-regular fa-clock"></i> ${article.minutes} menit membaca</span></div>
+      <div class="article-detail-meta"><span><i class="fa-regular fa-user" aria-hidden="true"></i> AGAMUA CODE</span><span><i class="fa-regular fa-clock" aria-hidden="true"></i> ${article.minutes} menit membaca</span></div>
     </header>
-    ${shareToolbar}
     <figure class="article-detail-cover"><img src="${escapeHtml(article.image)}" alt="${escapeHtml(article.imageAlt)}" /><figcaption>${escapeHtml(article.imageAlt)}</figcaption></figure>
     <div class="article-detail-body">${sections}
       <aside class="article-detail-note"><i class="fa-solid fa-lightbulb"></i><p>Belajar paling efektif dimulai dari kebutuhan nyata. Coba praktikkan satu langkah kecil dari panduan ini pada proyekmu.</p></aside>
     </div>
-    <div class="article-detail-footer"><p>Ingin belajar atau mengembangkan proyek bersama?</p><a class="articles-contact-link" href="../kontak/">Hubungi AGAMUA CODE <i class="fa-solid fa-arrow-right"></i></a></div>
-    ${related.length ? `<section class="article-related"><div class="articles-section-head"><div><p class="articles-kicker">Lanjutkan membaca</p><h2>Artikel terkait</h2></div></div><div class="articles-card-grid">${related.map((item) => articleCard(item)).join('')}</div></section>` : ''}`;
+    <div class="article-detail-tags" aria-label="Topik artikel"><a href="./?kategori=${encodeURIComponent(article.category)}"><i class="fa-solid fa-tag" aria-hidden="true"></i>${escapeHtml(article.category)}</a><a href="./?kategori=${encodeURIComponent(article.category)}">AGAMUA CODE</a></div>
+    ${shareToolbar(article, articleUrl)}
+    <nav class="article-detail-navigation" aria-label="Artikel sebelumnya dan berikutnya">
+      ${articleNavigationLink(articles[articleIndex - 1], 'Artikel sebelumnya', 'previous')}
+      ${articleNavigationLink(articles[articleIndex + 1], 'Artikel berikutnya', 'next')}
+    </nav>
+    <section class="article-detail-footer"><div><span class="articles-kicker">Hubungi AGAMUA CODE</span><h2>Wujudkan ide digital bersama komunitas Papua.</h2><p>Diskusikan kebutuhan website, sistem, atau proyek digital Anda bersama kami.</p></div><a class="articles-contact-link" href="../kontak/">Hubungi kami <i class="fa-solid fa-arrow-right"></i></a></section>
+    <section class="article-related"><div class="articles-section-head"><div><p class="articles-kicker">Lanjutkan membaca</p><h2>Artikel terkait</h2></div></div><div class="articles-card-grid">${recommended.map((item) => articleCard(item)).join('')}</div></section>`;
   updateArticleMetadata(article, articleUrl);
   window.refreshShareToolbars?.(detailView);
 }
@@ -335,11 +359,15 @@ function renderRoute() {
   const isDetail = Boolean(slug);
   listView.hidden = isDetail;
   detailView.hidden = !isDetail;
+  document.body.classList.toggle('article-detail-page', isDetail);
   document.querySelector('.articles-hero').hidden = isDetail;
   if (isDetail) {
     renderDetail(slug);
     window.scrollTo({ top: 0, behavior: 'auto' });
   } else {
+    const category = new URLSearchParams(location.search).get('kategori');
+    activeCategory = articleCategories.includes(category) ? category : 'Semua topik';
+    currentPage = 1;
     const listUrl = new URL('./', location.href).href;
     document.title = defaultArticleTitle;
     document.querySelector('meta[name="description"]').content = defaultArticleDescription;
@@ -356,7 +384,7 @@ function renderRoute() {
     setMetaContent('meta[name="twitter:image"]', defaultArticleImage);
     setMetaContent('meta[name="twitter:image:alt"]', 'AGAMUA CODE, komunitas teknologi dari Tanah Papua');
     document.getElementById('dynamic-article-jsonld')?.remove();
-    window.refreshShareToolbars?.(listView);
+    renderArticles();
   }
 }
 
@@ -367,13 +395,21 @@ function openArticle(slug) {
   renderRoute();
 }
 
-document.getElementById('article-featured').innerHTML = articleCard(articles[0], true);
 renderFilters();
 renderArticles();
 
 document.getElementById('article-search-form').addEventListener('submit', (event) => event.preventDefault());
 searchInput.addEventListener('input', () => {
   searchTerm = searchInput.value;
+  currentPage = 1;
+  renderArticles();
+});
+
+document.getElementById('articles-reset').addEventListener('click', () => {
+  activeCategory = 'Semua topik';
+  searchTerm = '';
+  currentPage = 1;
+  searchInput.value = '';
   renderArticles();
 });
 
@@ -387,6 +423,15 @@ document.addEventListener('click', (event) => {
   const categoryButton = event.target.closest('[data-category]');
   if (categoryButton) {
     activeCategory = categoryButton.dataset.category;
+    currentPage = 1;
+    renderArticles();
+    return;
+  }
+  const pageButton = event.target.closest('[data-page]');
+  if (pageButton && !pageButton.disabled) {
+    const requestedPage = Number(pageButton.dataset.page);
+    if (!Number.isInteger(requestedPage) || requestedPage < 1) return;
+    currentPage = requestedPage;
     renderArticles();
     return;
   }
@@ -394,12 +439,6 @@ document.addEventListener('click', (event) => {
     event.preventDefault();
     history.pushState({}, '', location.pathname);
     renderRoute();
-  }
-  if (event.target.closest('#articles-reset')) {
-    activeCategory = 'Semua topik';
-    searchTerm = '';
-    searchInput.value = '';
-    renderArticles();
   }
 });
 

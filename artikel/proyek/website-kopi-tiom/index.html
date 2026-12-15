@@ -42,13 +42,13 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="/css/style.css" />
 </head>
-<body data-page="artikel">
+<body data-page="artikel" class="article-detail-page">
   <div id="loader" aria-label="Memuat halaman"><div class="loader-wrap"><div class="spinner"></div><img src="/img/agamuacode.png" alt="" class="loader-avatar" /></div></div>
   <nav role="navigation" aria-label="Navigasi utama">
     <div class="nav-inner">
       <a href="/" class="nav-logo"><img src="/img/agamuacode.png" alt="" class="nav-avatar" width="52" height="52" /><span class="nav-logo-text"><strong>AGAMUA CODE</strong><small>Komunitas Teknologi Papua</small></span></a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/" data-nav="beranda">Beranda</a></li><li><a href="/tentang/" data-nav="tentang">Tentang</a></li><li><a href="/keahlian/" data-nav="keahlian">Layanan</a></li><li><a href="/mitra/" data-nav="mitra">Mitra</a></li><li><a href="/proyek/" data-nav="proyek">Portofolio</a></li><li><a href="/artikel/" data-nav="artikel" class="active" aria-current="page">Artikel</a></li><li><a href="/kontak/" data-nav="kontak">Kontak</a></li>
+        <li><a href="/" data-nav="beranda">Beranda</a></li><li><a href="/tentang/" data-nav="tentang">Tentang</a></li><li><a href="/keahlian/" data-nav="keahlian">Layanan</a></li><li><a href="/proyek/" data-nav="proyek">Portofolio</a></li><li><a href="/artikel/" data-nav="artikel" class="active" aria-current="page">Artikel</a></li><li><a href="/kontak/" data-nav="kontak">Kontak</a></li>
       </ul>
       <a href="https://wa.me/6285254175093" target="_blank" rel="noopener noreferrer" class="nav-cta"><i class="fa-brands fa-whatsapp"></i> Konsultasi Gratis</a>
       <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -57,16 +57,12 @@
   <main class="articles-page">
     <div class="articles-shell">
       <article class="article-detail">
-        <a class="article-back-link" href="/artikel/"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Semua artikel</a>
+        <nav class="article-detail-breadcrumb" aria-label="Breadcrumb"><a href="/">Beranda</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><a href="/artikel/">Artikel</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>Kopi Tiom dan Lani Mendek: Membawa Usaha Lokal ke Ruang Digital</span></nav>
         <header class="article-detail-header">
           <span class="articles-category">Proyek Papua · UMKM</span>
           <h1>Kopi Tiom dan Lani Mendek: Membawa Usaha Lokal ke Ruang Digital</h1>
-          <p>Studi kasus website usaha kopi yang merangkum profil, menu, layanan, dan informasi pemesanan untuk memperkenalkan produk lokal.</p>
-          <div class="article-detail-meta"><span>AGAMUA CODE</span><span><i class="fa-regular fa-clock" aria-hidden="true"></i> 7 menit membaca</span><span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Tanah Papua</span></div>
+          <div class="article-detail-meta"><span><i class="fa-regular fa-user" aria-hidden="true"></i> AGAMUA CODE</span><span><i class="fa-regular fa-clock" aria-hidden="true"></i> 7 menit membaca</span></div>
         </header>
-        <div class="article-share-block"><span>Bagikan artikel ini</span><div class="share-toolbar" data-share-title="Kopi Tiom dan Lani Mendek: Membawa Usaha Lokal ke Ruang Digital" data-share-url="https://agamuacode.github.io/artikel/proyek/website-kopi-tiom/">
-          <a data-share-platform="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a data-share-platform="facebook" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a data-share-platform="x" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a data-share-platform="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><button type="button" data-share-copy aria-label="Salin tautan artikel"><i class="fa-solid fa-link" aria-hidden="true"></i></button><button type="button" data-share-native aria-label="Bagikan artikel dari perangkat ini"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></button><span class="share-status" role="status" aria-live="polite"></span>
-        </div></div>
         <figure class="article-detail-cover"><img src="/assets/img/proyek-kopi-tiom.png" alt="Tampilan website Kopi Tiom dan Kopi Lani Mendek" width="900" height="560" fetchpriority="high" /><figcaption>Website profil, menu, layanan, dan pemesanan Kopi Tiom · Lani Mendek.</figcaption></figure>
         <div class="article-detail-body">
           <section><h2>Cerita produk lokal secara lebih luas</h2><p>Kopi Tiom dan Kopi Lani Mendek membawa nama produk lokal ke audiens yang lebih luas. Website memberi ruang bagi usaha untuk menyampaikan profil, memperkenalkan produk, dan memudahkan pengunjung memahami layanan yang ditawarkan.</p></section>
@@ -76,8 +72,21 @@
           <section><h2>Nilai digitalisasi bagi UMKM</h2><p>Website bukan pengganti kualitas produk maupun pelayanan. Ia menjadi saluran tambahan untuk menceritakan usaha, membangun kepercayaan, dan mengarahkan pelanggan pada informasi yang tepat. Isi yang akurat dan mudah diperbarui adalah bagian penting dari manfaat jangka panjangnya.</p></section>
           <aside class="article-detail-note"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i><p>Website usaha lokal paling berguna ketika informasi produk, layanan, dan cara pemesanannya jelas serta mudah diperbarui.</p></aside>
         </div>
-        <div class="article-detail-footer"><p>Ingin memperkenalkan usaha lokal Anda secara digital?</p><a class="articles-contact-link" href="/kontak/">Diskusikan bersama AGAMUA CODE <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        <div class="article-detail-tags" aria-label="Topik artikel"><a href="/artikel/?kategori=Proyek%20Papua"><i class="fa-solid fa-tag" aria-hidden="true"></i>Proyek Papua</a><a href="/artikel/?kategori=Proyek%20Papua">UMKM Lokal</a></div>
+        <div class="article-detail-share"><span>Bagikan artikel</span><div class="share-toolbar" data-share-title="Kopi Tiom dan Lani Mendek: Membawa Usaha Lokal ke Ruang Digital" data-share-url="https://agamuacode.github.io/artikel/proyek/website-kopi-tiom/">
+          <a data-share-platform="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a data-share-platform="facebook" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a data-share-platform="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a data-share-platform="x" target="_blank" rel="noopener noreferrer" aria-label="Bagikan melalui X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><button type="button" data-share-copy aria-label="Salin tautan artikel"><i class="fa-solid fa-link" aria-hidden="true"></i></button><button type="button" data-share-native aria-label="Bagikan artikel dari perangkat ini"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i></button><span class="share-status" role="status" aria-live="polite"></span>
+        </div></div>
+        <nav class="article-detail-navigation" aria-label="Artikel sebelumnya dan berikutnya">
+          <a href="/artikel/proyek/portal-akademik-sttb/" class="article-navigation-link article-navigation-previous"><span><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Artikel sebelumnya</span><strong>Portal Akademik STT Baptis Papua: Menata Informasi Pendidikan</strong></a>
+          <a href="/artikel/?baca=mulai-belajar-web" class="article-navigation-link article-navigation-next"><span>Artikel berikutnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span><strong>Mulai Belajar Web: Memahami HTML, CSS, dan JavaScript</strong></a>
+        </nav>
+        <section class="article-detail-footer"><div><span class="articles-kicker">Hubungi AGAMUA CODE</span><h2>Wujudkan ide digital bersama komunitas Papua.</h2><p>Diskusikan kebutuhan website, sistem, atau proyek digital Anda bersama kami.</p></div><a class="articles-contact-link" href="/kontak/">Hubungi kami <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></section>
         <a class="articles-contact-link" href="/proyek/"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Kembali ke portofolio</a>
+        <section class="article-related"><div class="articles-section-head"><div><p class="articles-kicker">Lanjutkan membaca</p><h2>Artikel terkait</h2></div></div><div class="articles-card-grid">
+          <article class="articles-card"><a class="articles-card-image" href="/artikel/proyek/beranda-agamua-code/"><img src="/assets/img/proyek-beranda-agamuacode.png" alt="Beranda AGAMUA CODE" loading="lazy" /></a><div class="articles-card-copy"><span class="articles-category">Proyek Papua</span><h3><a href="/artikel/proyek/beranda-agamua-code/">Beranda AGAMUA CODE: Ruang Digital untuk Komunitas Papua</a></h3><p>Ruang digital untuk mengenal komunitas dan karya AGAMUA CODE.</p><a class="articles-read-more" href="/artikel/proyek/beranda-agamua-code/">Baca selengkapnya <i class="fa-solid fa-arrow-right"></i></a></div></article>
+          <article class="articles-card"><a class="articles-card-image" href="/artikel/proyek/website-sacode/"><img src="/img/sacode.png" alt="Website Komunitas SaCode" loading="lazy" /></a><div class="articles-card-copy"><span class="articles-category">Proyek Papua</span><h3><a href="/artikel/proyek/website-sacode/">Website Komunitas SaCode: Ruang Digital untuk Coding di Papua</a></h3><p>Kisah portal komunitas teknologi dan coding di Tanah Papua.</p><a class="articles-read-more" href="/artikel/proyek/website-sacode/">Baca selengkapnya <i class="fa-solid fa-arrow-right"></i></a></div></article>
+          <article class="articles-card"><a class="articles-card-image" href="/artikel/proyek/portal-akademik-sttb/"><img src="/assets/img/stt-baptis-homepage.jpeg" alt="Halaman utama STT Baptis Papua" loading="lazy" /></a><div class="articles-card-copy"><span class="articles-category">Proyek Papua</span><h3><a href="/artikel/proyek/portal-akademik-sttb/">Portal Akademik STT Baptis Papua: Menata Informasi Pendidikan</a></h3><p>Kolaborasi website dan portal akademik untuk lembaga pendidikan.</p><a class="articles-read-more" href="/artikel/proyek/portal-akademik-sttb/">Baca selengkapnya <i class="fa-solid fa-arrow-right"></i></a></div></article>
+        </div></section>
       </article>
     </div>
   </main>

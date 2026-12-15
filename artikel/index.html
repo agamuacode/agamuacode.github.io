@@ -43,7 +43,6 @@
         <li><a href="../" data-nav="beranda">Beranda</a></li>
         <li><a href="../tentang/" data-nav="tentang">Tentang</a></li>
         <li><a href="../keahlian/" data-nav="keahlian">Layanan</a></li>
-        <li><a href="../mitra/" data-nav="mitra">Mitra</a></li>
         <li><a href="../proyek/" data-nav="proyek">Portofolio</a></li>
         <li><a href="../artikel/" data-nav="artikel">Artikel</a></li>
         <li><a href="../kontak/" data-nav="kontak">Kontak</a></li>
@@ -57,66 +56,39 @@
     </div>
   </nav>
 
-  <main class="articles-page">
+  <main class="articles-page articles-index">
     <div class="articles-shell">
       <header class="articles-hero">
         <div class="articles-breadcrumb" aria-label="Breadcrumb">
           <a href="../">Beranda</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span>Artikel</span>
         </div>
-        <p class="articles-eyebrow"><span></span> Wawasan digital dari Tanah Papua</p>
-        <h1>Ide, teknologi,<br /><em>dan masa depan digital.</em></h1>
-        <p class="articles-intro">Panduan praktis dan cerita seputar pengembangan web, teknologi, dan karya komunitas. Belajar satu langkah, lalu wujudkan ide berikutnya.</p>
-        <form class="articles-search" id="article-search-form" role="search">
-          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-          <input id="article-search" type="search" placeholder="Cari artikel atau topik..." aria-label="Cari artikel" autocomplete="off" />
-          <button type="submit">Cari</button>
-        </form>
-        <div class="articles-hero-meta"><span><i class="fa-regular fa-file-lines"></i> Panduan &amp; cerita proyek</span><span><i class="fa-solid fa-location-dot"></i> Dari Tanah Papua</span></div>
-        <div class="articles-page-share">
-          <span>Bagikan halaman artikel</span>
-          <div class="share-toolbar" data-share-title="Artikel & Cerita Proyek — AGAMUA CODE">
-            <a data-share-platform="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Bagikan halaman artikel melalui WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-            <a data-share-platform="facebook" target="_blank" rel="noopener noreferrer" aria-label="Bagikan halaman artikel melalui Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-            <a data-share-platform="linkedin" target="_blank" rel="noopener noreferrer" aria-label="Bagikan halaman artikel melalui LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-            <button type="button" data-share-copy aria-label="Salin tautan halaman artikel"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-            <span class="share-status" role="status" aria-live="polite"></span>
-          </div>
-        </div>
+        <h1>Artikel</h1>
+        <p class="articles-intro">Cerita proyek, panduan teknologi, dan wawasan digital dari komunitas AGAMUA CODE di Tanah Papua.</p>
       </header>
 
       <div id="articles-list-view">
-        <section class="articles-featured" id="article-featured" aria-label="Artikel pilihan"></section>
+        <section class="articles-toolbar" aria-label="Cari dan pilih topik artikel">
+          <form class="articles-search" id="article-search-form" role="search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input id="article-search" type="search" placeholder="Cari artikel atau topik..." aria-label="Cari artikel" autocomplete="off" />
+          </form>
+          <div class="articles-filters" id="articles-filters" aria-label="Filter kategori"></div>
+        </section>
 
-        <div class="articles-content-grid">
-          <section class="articles-results" aria-labelledby="articles-heading">
-            <div class="articles-section-head">
-              <div><p class="articles-kicker">Jelajahi pengetahuan</p><h2 id="articles-heading">Artikel terbaru</h2></div>
-              <p id="articles-count" class="articles-count" role="status" aria-live="polite"></p>
-            </div>
-            <div class="articles-filters" id="articles-filters" aria-label="Filter kategori"></div>
-            <div class="articles-card-grid" id="articles-grid"></div>
-            <div class="articles-empty" id="articles-empty" hidden>
-              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-              <h3>Artikel belum ditemukan</h3>
-              <p>Coba kata kunci lain atau pilih kategori yang berbeda.</p>
-              <button type="button" id="articles-reset">Tampilkan semua artikel</button>
-            </div>
-          </section>
-
-          <aside class="articles-sidebar" aria-label="Jelajahi topik artikel">
-            <div class="articles-sidebar-card">
-              <p class="articles-kicker">Pilih bidang</p>
-              <h2>Jelajahi topik</h2>
-              <div id="articles-topics" class="articles-topics"></div>
-            </div>
-            <div class="articles-sidebar-cta">
-              <span class="articles-cta-icon"><i class="fa-solid fa-lightbulb"></i></span>
-              <h2>Punya ide digital?</h2>
-              <p>Mari diskusikan kebutuhan dan langkah awal proyekmu bersama kami.</p>
-              <a href="../kontak/">Mulai percakapan <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-          </aside>
-        </div>
+        <section class="articles-results" aria-labelledby="articles-heading">
+          <div class="articles-section-head">
+            <h2 id="articles-heading">Jelajahi semua artikel</h2>
+            <p id="articles-count" class="articles-count" role="status" aria-live="polite"></p>
+          </div>
+          <div class="articles-card-grid" id="articles-grid"></div>
+          <div class="articles-empty" id="articles-empty" hidden>
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <h3>Artikel belum ditemukan</h3>
+            <p>Coba kata kunci lain atau pilih kategori yang berbeda.</p>
+            <button type="button" id="articles-reset">Tampilkan semua artikel</button>
+          </div>
+          <nav class="articles-pagination" id="articles-pagination" aria-label="Halaman artikel"></nav>
+        </section>
       </div>
 
       <article id="article-detail-view" class="article-detail" hidden></article>

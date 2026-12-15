@@ -135,7 +135,6 @@
       <li><a href="./" data-nav="beranda" class="active" aria-current="page">Beranda</a></li>
       <li><a href="tentang/" data-nav="tentang">Tentang</a></li>
       <li><a href="keahlian/" data-nav="keahlian">Layanan</a></li>
-      <li><a href="mitra/" data-nav="mitra">Mitra</a></li>
       <li><a href="proyek/" data-nav="proyek">Portofolio</a></li>
       <li><a href="artikel/" data-nav="artikel">Artikel</a></li>
       <li><a href="kontak/" data-nav="kontak">Kontak</a></li>
@@ -234,7 +233,6 @@
       <div class="home-partners-heading">
         <div><span class="section-label">Jejaring kolaborasi</span><h2 id="home-partners-title" class="home-section-title">Bertumbuh bersama <em>mitra kerja.</em></h2><p>Pemerintah, sekolah, kampus, komunitas, layanan publik, dan usaha lokal bergerak bersama membangun dampak digital.</p></div>
         <div class="home-partners-actions">
-          <a class="home-text-link" href="mitra/">Kenali mitra kami <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           <button class="home-partners-toggle" id="homePartnersToggle" type="button" aria-label="Jeda pergerakan logo mitra" aria-pressed="false"><i class="fa-solid fa-pause" aria-hidden="true"></i><span>Jeda</span></button>
         </div>
       </div>
@@ -285,6 +283,40 @@
     </div>
   </section>
 </div>
+
+  <section class="home-section home-gallery" aria-label="Galeri foto AGAMUA CODE">
+    <div class="home-shell">
+      <div class="home-gallery-grid" id="homeGalleryGrid">
+        <button class="home-gallery-item" type="button" data-gallery-src="assets/img/ruang-kerja.jpg" data-gallery-alt="Foto ruang kerja komputer" aria-label="Buka foto 1">
+          <img src="assets/img/ruang-kerja.jpg" alt="" loading="lazy" decoding="async" />
+        </button>
+        <button class="home-gallery-item" type="button" data-gallery-src="assets/img/sacodecode.jpeg" data-gallery-alt="Foto kegiatan komunitas SaCode" aria-label="Buka foto 2">
+          <img src="assets/img/sacodecode.jpeg" alt="" loading="lazy" decoding="async" />
+        </button>
+        <button class="home-gallery-item" type="button" data-gallery-src="assets/img/galeri/diskusi-tim.jpg" data-gallery-alt="Foto diskusi tim" aria-label="Buka foto 3">
+          <img src="assets/img/galeri/diskusi-tim.jpg" alt="" loading="lazy" decoding="async" />
+        </button>
+        <button class="home-gallery-item" type="button" data-gallery-src="assets/img/galeri/presentasi-tim.jpg" data-gallery-alt="Foto presentasi tim" aria-label="Buka foto 4">
+          <img src="assets/img/galeri/presentasi-tim.jpg" alt="" loading="lazy" decoding="async" />
+        </button>
+        <button class="home-gallery-item" type="button" data-gallery-src="assets/img/galeri/perencanaan-tim.jpg" data-gallery-alt="Foto perencanaan tim" aria-label="Buka foto 5">
+          <img src="assets/img/galeri/perencanaan-tim.jpg" alt="" loading="lazy" decoding="async" />
+        </button>
+        <button class="home-gallery-item" type="button" data-gallery-src="assets/img/galeri/kolaborasi-tim.jpg" data-gallery-alt="Foto kolaborasi tim" aria-label="Buka foto 6">
+          <img src="assets/img/galeri/kolaborasi-tim.jpg" alt="" loading="lazy" decoding="async" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="home-gallery-dialog" id="homeGalleryDialog" aria-label="Tampilan foto galeri">
+    <button class="home-gallery-close" id="homeGalleryClose" type="button" aria-label="Tutup foto"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <button class="home-gallery-nav home-gallery-prev" id="homeGalleryPrev" type="button" aria-label="Foto sebelumnya"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <div class="home-gallery-view">
+      <img id="homeGalleryImage" src="" alt="" />
+    </div>
+    <button class="home-gallery-nav home-gallery-next" id="homeGalleryNext" type="button" aria-label="Foto berikutnya"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+  </dialog>
 
 </main>
 
